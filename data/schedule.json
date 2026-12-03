@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-02T18:11:03.229392+00:00",
+  "updatedAt": "2026-12-03T17:00:39.054619+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -1166,7 +1166,7 @@
       "venue": "Mehrzweckhalle, Gerhart-Hauptmann-Str. 3, 86720, Nördlingen",
       "score": "",
       "confirmed": false,
-      "cancelled": false,
+      "cancelled": true,
       "forfeit": false,
       "teamForfeit": false,
       "source": "https://www.basketball-bund.net/rest/match/id/2925866/matchInfo",
