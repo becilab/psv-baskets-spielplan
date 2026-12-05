@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-04T17:15:09.687906+00:00",
+  "updatedAt": "2026-12-05T17:00:40.266727+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -1107,7 +1107,7 @@
       "homeTeam": "TSV Nördlingen 2",
       "awayTeam": "PSV Ingolstadt",
       "venue": "Mehrzweckhalle, Gerhart-Hauptmann-Str. 3, 86720, Nördlingen",
-      "score": "",
+      "score": "31:96",
       "confirmed": false,
       "cancelled": false,
       "forfeit": false,
@@ -1126,7 +1126,7 @@
       "homeTeam": "BBU'01 Sektion BY",
       "awayTeam": "PSV Ingolstadt",
       "venue": "Allianz Court, Wiblinger Str. 37, 89231, Neu-Ulm",
-      "score": "",
+      "score": "74:101",
       "confirmed": false,
       "cancelled": false,
       "forfeit": false,
@@ -2506,7 +2506,7 @@
     {
       "id": 2905087,
       "date": "2027-03-14",
-      "time": "15:00",
+      "time": "16:00",
       "team": "U14 LL",
       "league": "Landesliga U14 männlich Nord",
       "home": false,
@@ -2523,7 +2523,7 @@
       "leagueId": 54352,
       "movedFrom": {
         "date": "2027-03-14",
-        "time": "15:30"
+        "time": "15:00"
       }
     },
     {
