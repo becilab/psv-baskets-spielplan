@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-06T17:15:16.289376+00:00",
+  "updatedAt": "2026-12-07T17:00:41.146150+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -1146,7 +1146,7 @@
       "awayTeam": "TSV Jahn Freising",
       "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
       "score": "60:74",
-      "confirmed": false,
+      "confirmed": true,
       "cancelled": false,
       "forfeit": false,
       "teamForfeit": false,
@@ -1202,7 +1202,7 @@
       "homeTeam": "BG Leitershofen/Stadtbergen",
       "awayTeam": "PSV Ingolstadt",
       "venue": "MZWH Stadtbergen, Heinrich-Gerlach-Str., 86391, Stadtbergen",
-      "score": "",
+      "score": "69:88",
       "confirmed": false,
       "cancelled": false,
       "forfeit": false,
