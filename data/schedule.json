@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-07T17:00:41.146150+00:00",
+  "updatedAt": "2026-12-08T17:00:40.860994+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -1402,25 +1402,6 @@
       "leagueId": 54471
     },
     {
-      "id": 2904449,
-      "date": "2026-12-19",
-      "time": "15:00",
-      "team": "U16 BYL",
-      "league": "Bayernliga U16 männlich Mitte",
-      "home": true,
-      "homeTeam": "PSV Baskets Ingolstadt",
-      "awayTeam": "TSV Schwaben Augsburg",
-      "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
-      "score": "",
-      "confirmed": false,
-      "cancelled": false,
-      "forfeit": false,
-      "teamForfeit": false,
-      "source": "https://www.basketball-bund.net/rest/match/id/2904449/matchInfo",
-      "competition": "league",
-      "leagueId": 54305
-    },
-    {
       "id": 2924638,
       "date": "2026-12-19",
       "time": "17:30",
@@ -1970,6 +1951,29 @@
       "source": "https://www.basketball-bund.net/rest/match/id/2925292/matchInfo",
       "competition": "league",
       "leagueId": 54471
+    },
+    {
+      "id": 2904449,
+      "date": "2027-02-07",
+      "time": "13:00",
+      "team": "U16 BYL",
+      "league": "Bayernliga U16 männlich Mitte",
+      "home": true,
+      "homeTeam": "PSV Baskets Ingolstadt",
+      "awayTeam": "TSV Schwaben Augsburg",
+      "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
+      "score": "",
+      "confirmed": false,
+      "cancelled": false,
+      "forfeit": false,
+      "teamForfeit": false,
+      "source": "https://www.basketball-bund.net/rest/match/id/2904449/matchInfo",
+      "competition": "league",
+      "leagueId": 54305,
+      "movedFrom": {
+        "date": "2026-12-19",
+        "time": "15:00"
+      }
     },
     {
       "id": 2844735,
