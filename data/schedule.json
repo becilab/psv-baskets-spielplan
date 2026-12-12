@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-10T17:02:18.438109+00:00",
+  "updatedAt": "2026-12-12T05:57:56.587873+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -718,25 +718,6 @@
       "leagueId": 54305
     },
     {
-      "id": 2924872,
-      "date": "2026-11-14",
-      "time": "17:30",
-      "team": "U18 BOL",
-      "league": "Bezirksoberliga U18 männlich 26/27",
-      "home": true,
-      "homeTeam": "PSV Ingolstadt",
-      "awayTeam": "TV 1847 Augsburg",
-      "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
-      "score": "",
-      "confirmed": false,
-      "cancelled": true,
-      "forfeit": false,
-      "teamForfeit": false,
-      "source": "https://www.basketball-bund.net/rest/match/id/2924872/matchInfo",
-      "competition": "league",
-      "leagueId": 54459
-    },
-    {
       "id": 2925252,
       "date": "2026-11-15",
       "time": "11:00",
@@ -1423,6 +1404,29 @@
       "source": "https://www.basketball-bund.net/rest/match/id/2924638/matchInfo",
       "competition": "league",
       "leagueId": 54507
+    },
+    {
+      "id": 2924872,
+      "date": "2026-12-20",
+      "time": "11:00",
+      "team": "U18 BOL",
+      "league": "Bezirksoberliga U18 männlich 26/27",
+      "home": true,
+      "homeTeam": "PSV Ingolstadt",
+      "awayTeam": "TV 1847 Augsburg",
+      "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
+      "score": "",
+      "confirmed": false,
+      "cancelled": false,
+      "forfeit": false,
+      "teamForfeit": false,
+      "source": "https://www.basketball-bund.net/rest/match/id/2924872/matchInfo",
+      "competition": "league",
+      "leagueId": 54459,
+      "movedFrom": {
+        "date": "2026-11-14",
+        "time": "17:30"
+      }
     },
     {
       "id": 2844715,
