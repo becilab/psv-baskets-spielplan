@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-18T17:03:02.138411+00:00",
+  "updatedAt": "2026-12-19T17:15:16.573433+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -1377,7 +1377,7 @@
       "homeTeam": "PSV Ingolstadt",
       "awayTeam": "TSV Etting-Ingolstadt",
       "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
-      "score": "",
+      "score": "103:67",
       "confirmed": false,
       "cancelled": false,
       "forfeit": false,
