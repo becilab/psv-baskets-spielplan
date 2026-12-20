@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "updatedAt": "2026-12-19T17:15:16.573433+00:00",
+  "updatedAt": "2026-12-20T17:59:50.139664+00:00",
   "sources": [
     "https://www.basketball-bund.net/rest/team/id/163593/matches",
     "https://www.basketball-bund.net/rest/team/id/231444/matches",
@@ -1321,7 +1321,7 @@
       "awayTeam": "PSV Ingolstadt 2",
       "venue": "Gymnasium, Alter Postweg 3, 86343, Königsbrunn",
       "score": "104:58",
-      "confirmed": false,
+      "confirmed": true,
       "cancelled": false,
       "forfeit": false,
       "teamForfeit": false,
@@ -1415,7 +1415,7 @@
       "homeTeam": "PSV Ingolstadt",
       "awayTeam": "TV 1847 Augsburg",
       "venue": "August-Horch-Schule, Furtwänglerstr. 9, 85057, Ingolstadt",
-      "score": "",
+      "score": "201:58",
       "confirmed": false,
       "cancelled": false,
       "forfeit": false,
